@@ -1,0 +1,839 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05CA4506129EB20EE408C09D /* MessagesAssets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1792007BFDB6796012B1F9F1 /* MessagesAssets.xcassets */; };
+		06E3A0DC6C215D7C9C3C8FAD /* GIFDeckCore in Frameworks */ = {isa = PBXBuildFile; productRef = 81A70C1E31D07282D3756227 /* GIFDeckCore */; };
+		0729E1F213C4974AA59B4798 /* ProvisioningProfileTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4D972DF641450A8372ABFF0 /* ProvisioningProfileTests.swift */; };
+		078A54265841E81A6744CD87 /* ManualHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 139A545F8D2377EC3B58BABA /* ManualHomeView.swift */; };
+		078B2E812A0BD7B6BED82E52 /* AnimatedGIFView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01B61F11397DF52AAF4233E7 /* AnimatedGIFView.swift */; };
+		1799820A6F20513C52AC917E /* Messages-120x90.png in Resources */ = {isa = PBXBuildFile; fileRef = A170420D1A6F24922EA4CB71 /* Messages-120x90.png */; };
+		1F344CB6DF908E126FDFF973 /* GIFDeckIcon29@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = F949A7401E2F86C1BF00EAC4 /* GIFDeckIcon29@3x.png */; };
+		24B3D0201B4448D694854090 /* Messages-1024x768.png in Resources */ = {isa = PBXBuildFile; fileRef = 3F47EAF20A18F031BFFA074F /* Messages-1024x768.png */; };
+		3D6454D02E7B8D3014421459 /* PhotosUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 45F9261D9490BD1EBDAEDAA6 /* PhotosUI.framework */; };
+		3EC057984682E23E7013E0A5 /* LibraryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4AB6C2F3A25DCCAC374B25F /* LibraryTests.swift */; };
+		45C3621737179BA632343F7D /* Messages-58x58.png in Resources */ = {isa = PBXBuildFile; fileRef = 82120F6A0AE73008B40D76AD /* Messages-58x58.png */; };
+		4C56784D6F49FDC9159120BD /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A21126409426A8E00EF42D9A /* Theme.swift */; };
+		5EC6F63EBC4B4B9CED466520 /* GIFDeckApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1643AE173C99937AB1B8BBC2 /* GIFDeckApp.swift */; };
+		676950E35A2859E0968F311E /* GIFDeckCore in Frameworks */ = {isa = PBXBuildFile; productRef = 643D0A13CA83A7EA4438474D /* GIFDeckCore */; };
+		6A875B5DF0AADFF0946E7710 /* Messages-96x72.png in Resources */ = {isa = PBXBuildFile; fileRef = 16150DFF5D91377ABA63F845 /* Messages-96x72.png */; };
+		72A9A606F49A0B9E803AFA9B /* ImportLibraryModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 032093B358A54C040AAEC3D1 /* ImportLibraryModel.swift */; };
+		73652355399413FB80C9D043 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = D90DB564B9E5361BEF0ECB9E /* PrivacyInfo.xcprivacy */; };
+		75CF14237B57B9C5758FD194 /* Messages-134x100.png in Resources */ = {isa = PBXBuildFile; fileRef = B0A77BF9754AE30A4FF38F34 /* Messages-134x100.png */; };
+		76D27D5466500B6B156503E8 /* GIFGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = E693B0C295E9ABF99FCCCF3A /* GIFGrid.swift */; };
+		829B2951E4981C04B9D24D52 /* Messages-180x135.png in Resources */ = {isa = PBXBuildFile; fileRef = E3F2FE5D98FA5DD0718183FA /* Messages-180x135.png */; };
+		8C4B252B1D2A409A22CD9EEA /* ImageIO.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DE38A70527E6F7BF4DDA2C36 /* ImageIO.framework */; };
+		8DFEA1331344AF30B5D63B3A /* GIFDeckMessages.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 9F970B77EA9C6C9CF059E47B /* GIFDeckMessages.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		963652DA8EE65A8E7FE14FA9 /* GIFDeckIcon60@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = C7B09345D61E3C1C81AB426A /* GIFDeckIcon60@3x.png */; };
+		998F182AFF46D6FA4AC29888 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A21126409426A8E00EF42D9A /* Theme.swift */; };
+		9C06A7282CB95FF7A6B9F9BD /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = D90DB564B9E5361BEF0ECB9E /* PrivacyInfo.xcprivacy */; };
+		9C6257DA98FA58D6DE3D6B97 /* Messages-148x110.png in Resources */ = {isa = PBXBuildFile; fileRef = DCB82E8D4F89266A7A90CA3A /* Messages-148x110.png */; };
+		B687A95DBC5F343A67342BBB /* MessagesViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84A41031CB3606D64A10726E /* MessagesViewController.swift */; };
+		C0CD3F9713A8E5F739BBEEFA /* Messages-81x60.png in Resources */ = {isa = PBXBuildFile; fileRef = EF2AE43CD5602935CBFF1D53 /* Messages-81x60.png */; };
+		CAD1824DC2EBDC08C9C48C05 /* Messages-54x40.png in Resources */ = {isa = PBXBuildFile; fileRef = 051D4CA5CF2A9D28DADCD5BD /* Messages-54x40.png */; };
+		D21382EC9A491E3F1E123BE5 /* GIFDeckIcon60@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = D906E4C20C569B2A5A45994F /* GIFDeckIcon60@2x.png */; };
+		D4A69EA60C92E2A79D80ACAA /* ImportLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AB27B4455201549774AF6B3 /* ImportLibraryView.swift */; };
+		D8028DCBC235FD5C8C5652D5 /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBEB21706F83DB9E5E500748 /* AppEnvironment.swift */; };
+		DF1B46A1DAC1EFD6505867BD /* GIFDeckIcon40@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 90CBB36D6D223FE96E4A4323 /* GIFDeckIcon40@3x.png */; };
+		E969318B8C74E28B4D7D14F7 /* AppAssets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EDDAC17F77BF19126FF90EA3 /* AppAssets.xcassets */; };
+		EA9C1B05CB2D381E11482D60 /* Messages-87x87.png in Resources */ = {isa = PBXBuildFile; fileRef = CED82B36CF3F9FFB57B7165C /* Messages-87x87.png */; };
+		ED311DF2D6BB1D043D514B70 /* GIFDeckIcon29@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 401F14AD4EAB8597923CF5EF /* GIFDeckIcon29@2x.png */; };
+		F3517FE2A48789A0C68276A2 /* Messages.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B3B504E6FD6EC9D96DA881E7 /* Messages.framework */; };
+		F7343DDC57E72A0B4674B3BD /* GIFDeckCore in Frameworks */ = {isa = PBXBuildFile; productRef = C17B1E7DE1FA804E3D23CCB5 /* GIFDeckCore */; };
+		FAF124D2BD207C0434AEF84E /* ImageIO.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DE38A70527E6F7BF4DDA2C36 /* ImageIO.framework */; };
+		FAF27EE1A2AFE2AA03561712 /* GIFDeckIcon40@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2D20D9C7686C30DBD5ABE9BD /* GIFDeckIcon40@2x.png */; };
+		FC97A90F3F2A8D240355669E /* Messages-64x48.png in Resources */ = {isa = PBXBuildFile; fileRef = D527BDF5571B74EBEF8D1859 /* Messages-64x48.png */; };
+		FF0AF685FF5E032D54D50E61 /* NativeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C11AE2D5F9F2286E378B3B18 /* NativeTests.swift */; };
+		FFC236F15E54FA6F8B8487D1 /* PhotoImport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BD918DC1DEFDBDCDDFCB3CD /* PhotoImport.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3561A78FC03C6F11A8BD2A88 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9DC78D62472F7B77D7A76136 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 67A7336760728220B78ABF10;
+			remoteInfo = GIFDeckMessages;
+		};
+		78600FCE20EE7D448E57EE94 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9DC78D62472F7B77D7A76136 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8179A67851D3F76509BED811;
+			remoteInfo = GIFDeck;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B9CA34C4BF74653E0982929F /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				8DFEA1331344AF30B5D63B3A /* GIFDeckMessages.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		01B61F11397DF52AAF4233E7 /* AnimatedGIFView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimatedGIFView.swift; sourceTree = "<group>"; };
+		032093B358A54C040AAEC3D1 /* ImportLibraryModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportLibraryModel.swift; sourceTree = "<group>"; };
+		051D4CA5CF2A9D28DADCD5BD /* Messages-54x40.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Messages-54x40.png"; sourceTree = "<group>"; };
+		139A545F8D2377EC3B58BABA /* ManualHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManualHomeView.swift; sourceTree = "<group>"; };
+		16150DFF5D91377ABA63F845 /* Messages-96x72.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Messages-96x72.png"; sourceTree = "<group>"; };
+		1643AE173C99937AB1B8BBC2 /* GIFDeckApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GIFDeckApp.swift; sourceTree = "<group>"; };
+		1792007BFDB6796012B1F9F1 /* MessagesAssets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = MessagesAssets.xcassets; sourceTree = "<group>"; };
+		2AB27B4455201549774AF6B3 /* ImportLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportLibraryView.swift; sourceTree = "<group>"; };
+		2D20D9C7686C30DBD5ABE9BD /* GIFDeckIcon40@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "GIFDeckIcon40@2x.png"; sourceTree = "<group>"; };
+		2FA01DDB2C21FAE26C3E42F8 /* GIFDeck.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GIFDeck.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3BD918DC1DEFDBDCDDFCB3CD /* PhotoImport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoImport.swift; sourceTree = "<group>"; };
+		3F47EAF20A18F031BFFA074F /* Messages-1024x768.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Messages-1024x768.png"; sourceTree = "<group>"; };
+		401F14AD4EAB8597923CF5EF /* GIFDeckIcon29@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "GIFDeckIcon29@2x.png"; sourceTree = "<group>"; };
+		45F9261D9490BD1EBDAEDAA6 /* PhotosUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PhotosUI.framework; path = System/Library/Frameworks/PhotosUI.framework; sourceTree = SDKROOT; };
+		46ACFCF21A233699DBFDF6DD /* Core */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Core; path = Core; sourceTree = SOURCE_ROOT; };
+		82120F6A0AE73008B40D76AD /* Messages-58x58.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Messages-58x58.png"; sourceTree = "<group>"; };
+		84A41031CB3606D64A10726E /* MessagesViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessagesViewController.swift; sourceTree = "<group>"; };
+		90CBB36D6D223FE96E4A4323 /* GIFDeckIcon40@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "GIFDeckIcon40@3x.png"; sourceTree = "<group>"; };
+		9F970B77EA9C6C9CF059E47B /* GIFDeckMessages.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = GIFDeckMessages.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		9FBDEA0648E39AB8C2A15882 /* Identifiers.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Identifiers.xcconfig; sourceTree = "<group>"; };
+		A170420D1A6F24922EA4CB71 /* Messages-120x90.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Messages-120x90.png"; sourceTree = "<group>"; };
+		A21126409426A8E00EF42D9A /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		B0A77BF9754AE30A4FF38F34 /* Messages-134x100.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Messages-134x100.png"; sourceTree = "<group>"; };
+		B3B504E6FD6EC9D96DA881E7 /* Messages.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Messages.framework; path = System/Library/Frameworks/Messages.framework; sourceTree = SDKROOT; };
+		C11AE2D5F9F2286E378B3B18 /* NativeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeTests.swift; sourceTree = "<group>"; };
+		C4AB6C2F3A25DCCAC374B25F /* LibraryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryTests.swift; sourceTree = "<group>"; };
+		C4D972DF641450A8372ABFF0 /* ProvisioningProfileTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProvisioningProfileTests.swift; sourceTree = "<group>"; };
+		C7B09345D61E3C1C81AB426A /* GIFDeckIcon60@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "GIFDeckIcon60@3x.png"; sourceTree = "<group>"; };
+		CCA6A6FEE148497D011A69FD /* GIFDeckTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = GIFDeckTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CED82B36CF3F9FFB57B7165C /* Messages-87x87.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Messages-87x87.png"; sourceTree = "<group>"; };
+		D527BDF5571B74EBEF8D1859 /* Messages-64x48.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Messages-64x48.png"; sourceTree = "<group>"; };
+		D906E4C20C569B2A5A45994F /* GIFDeckIcon60@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "GIFDeckIcon60@2x.png"; sourceTree = "<group>"; };
+		D90DB564B9E5361BEF0ECB9E /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		DBEB21706F83DB9E5E500748 /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		DCB82E8D4F89266A7A90CA3A /* Messages-148x110.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Messages-148x110.png"; sourceTree = "<group>"; };
+		DE38A70527E6F7BF4DDA2C36 /* ImageIO.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ImageIO.framework; path = System/Library/Frameworks/ImageIO.framework; sourceTree = SDKROOT; };
+		E3F2FE5D98FA5DD0718183FA /* Messages-180x135.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Messages-180x135.png"; sourceTree = "<group>"; };
+		E693B0C295E9ABF99FCCCF3A /* GIFGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GIFGrid.swift; sourceTree = "<group>"; };
+		EDDAC17F77BF19126FF90EA3 /* AppAssets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = AppAssets.xcassets; sourceTree = "<group>"; };
+		EF2AE43CD5602935CBFF1D53 /* Messages-81x60.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Messages-81x60.png"; sourceTree = "<group>"; };
+		F949A7401E2F86C1BF00EAC4 /* GIFDeckIcon29@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "GIFDeckIcon29@3x.png"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2F5FEB6074D3562703AF8165 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7343DDC57E72A0B4674B3BD /* GIFDeckCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E5773100F3DB8A0ED3A7DCF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				676950E35A2859E0968F311E /* GIFDeckCore in Frameworks */,
+				F3517FE2A48789A0C68276A2 /* Messages.framework in Frameworks */,
+				3D6454D02E7B8D3014421459 /* PhotosUI.framework in Frameworks */,
+				FAF124D2BD207C0434AEF84E /* ImageIO.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		793A589EBFB7778AED971AFF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				06E3A0DC6C215D7C9C3C8FAD /* GIFDeckCore in Frameworks */,
+				8C4B252B1D2A409A22CD9EEA /* ImageIO.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0D71C54AFFA498D92359FF38 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				C11AE2D5F9F2286E378B3B18 /* NativeTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		3346E99FA4DA5575974029D9 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				46ACFCF21A233699DBFDF6DD /* Core */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		4CEEFC3CFB3558B1EECA5860 /* StandaloneAppIcons */ = {
+			isa = PBXGroup;
+			children = (
+				401F14AD4EAB8597923CF5EF /* GIFDeckIcon29@2x.png */,
+				F949A7401E2F86C1BF00EAC4 /* GIFDeckIcon29@3x.png */,
+				2D20D9C7686C30DBD5ABE9BD /* GIFDeckIcon40@2x.png */,
+				90CBB36D6D223FE96E4A4323 /* GIFDeckIcon40@3x.png */,
+				D906E4C20C569B2A5A45994F /* GIFDeckIcon60@2x.png */,
+				C7B09345D61E3C1C81AB426A /* GIFDeckIcon60@3x.png */,
+			);
+			path = StandaloneAppIcons;
+			sourceTree = "<group>";
+		};
+		52CFCA15B2E0B96717288046 /* StandaloneMessagesIcons */ = {
+			isa = PBXGroup;
+			children = (
+				051D4CA5CF2A9D28DADCD5BD /* Messages-54x40.png */,
+				82120F6A0AE73008B40D76AD /* Messages-58x58.png */,
+				D527BDF5571B74EBEF8D1859 /* Messages-64x48.png */,
+				EF2AE43CD5602935CBFF1D53 /* Messages-81x60.png */,
+				CED82B36CF3F9FFB57B7165C /* Messages-87x87.png */,
+				16150DFF5D91377ABA63F845 /* Messages-96x72.png */,
+				A170420D1A6F24922EA4CB71 /* Messages-120x90.png */,
+				B0A77BF9754AE30A4FF38F34 /* Messages-134x100.png */,
+				DCB82E8D4F89266A7A90CA3A /* Messages-148x110.png */,
+				E3F2FE5D98FA5DD0718183FA /* Messages-180x135.png */,
+				3F47EAF20A18F031BFFA074F /* Messages-1024x768.png */,
+			);
+			path = StandaloneMessagesIcons;
+			sourceTree = "<group>";
+		};
+		5CF60D682FDA89F33BEB7278 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2FA01DDB2C21FAE26C3E42F8 /* GIFDeck.app */,
+				9F970B77EA9C6C9CF059E47B /* GIFDeckMessages.appex */,
+				CCA6A6FEE148497D011A69FD /* GIFDeckTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5EC15AC5084E1D71CE9D7E12 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				9FBDEA0648E39AB8C2A15882 /* Identifiers.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		63E3B9E0B1843FE2F687C8D1 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				1643AE173C99937AB1B8BBC2 /* GIFDeckApp.swift */,
+				139A545F8D2377EC3B58BABA /* ManualHomeView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		660F82A268B8221DD4CE9139 /* MessagesExtension */ = {
+			isa = PBXGroup;
+			children = (
+				84A41031CB3606D64A10726E /* MessagesViewController.swift */,
+			);
+			path = MessagesExtension;
+			sourceTree = "<group>";
+		};
+		6D5C0B2201080CE1D9107F7B /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				DBEB21706F83DB9E5E500748 /* AppEnvironment.swift */,
+				032093B358A54C040AAEC3D1 /* ImportLibraryModel.swift */,
+				3BD918DC1DEFDBDCDDFCB3CD /* PhotoImport.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		6F6CC73C61865B66EF9210C7 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				A6A1BB1925580EA653F2DFB5 /* Tests */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		7475A76F8AAA454BA0D9C51A = {
+			isa = PBXGroup;
+			children = (
+				63E3B9E0B1843FE2F687C8D1 /* App */,
+				5EC15AC5084E1D71CE9D7E12 /* Config */,
+				6F6CC73C61865B66EF9210C7 /* Core */,
+				660F82A268B8221DD4CE9139 /* MessagesExtension */,
+				3346E99FA4DA5575974029D9 /* Packages */,
+				BC8BBAA25645E016E557D572 /* Resources */,
+				6D5C0B2201080CE1D9107F7B /* Shared */,
+				0D71C54AFFA498D92359FF38 /* Tests */,
+				9721E05332D136B368C87527 /* UI */,
+				7667C459A31EC0E9F3E50454 /* Frameworks */,
+				5CF60D682FDA89F33BEB7278 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7667C459A31EC0E9F3E50454 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DE38A70527E6F7BF4DDA2C36 /* ImageIO.framework */,
+				B3B504E6FD6EC9D96DA881E7 /* Messages.framework */,
+				45F9261D9490BD1EBDAEDAA6 /* PhotosUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		93EBD891B137D504A1FD0AD8 /* GIFDeckCoreTests */ = {
+			isa = PBXGroup;
+			children = (
+				C4AB6C2F3A25DCCAC374B25F /* LibraryTests.swift */,
+				C4D972DF641450A8372ABFF0 /* ProvisioningProfileTests.swift */,
+			);
+			path = GIFDeckCoreTests;
+			sourceTree = "<group>";
+		};
+		9721E05332D136B368C87527 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				01B61F11397DF52AAF4233E7 /* AnimatedGIFView.swift */,
+				E693B0C295E9ABF99FCCCF3A /* GIFGrid.swift */,
+				2AB27B4455201549774AF6B3 /* ImportLibraryView.swift */,
+				A21126409426A8E00EF42D9A /* Theme.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		A6A1BB1925580EA653F2DFB5 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				93EBD891B137D504A1FD0AD8 /* GIFDeckCoreTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		BC8BBAA25645E016E557D572 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				4CEEFC3CFB3558B1EECA5860 /* StandaloneAppIcons */,
+				52CFCA15B2E0B96717288046 /* StandaloneMessagesIcons */,
+				EDDAC17F77BF19126FF90EA3 /* AppAssets.xcassets */,
+				1792007BFDB6796012B1F9F1 /* MessagesAssets.xcassets */,
+				D90DB564B9E5361BEF0ECB9E /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		67A7336760728220B78ABF10 /* GIFDeckMessages */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2FBD8808AFC1FD04670865C6 /* Build configuration list for PBXNativeTarget "GIFDeckMessages" */;
+			buildPhases = (
+				C9AC57F247687AE73CAA5939 /* Sources */,
+				8425BCADA371D4311AE9EF47 /* Resources */,
+				6E5773100F3DB8A0ED3A7DCF /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GIFDeckMessages;
+			packageProductDependencies = (
+				643D0A13CA83A7EA4438474D /* GIFDeckCore */,
+			);
+			productName = GIFDeckMessages;
+			productReference = 9F970B77EA9C6C9CF059E47B /* GIFDeckMessages.appex */;
+			productType = "com.apple.product-type.app-extension.messages";
+		};
+		8179A67851D3F76509BED811 /* GIFDeck */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 01BF043A1E3CEA92B40DA950 /* Build configuration list for PBXNativeTarget "GIFDeck" */;
+			buildPhases = (
+				2585E1224C17773822C7516E /* Sources */,
+				04C8F23AE3E75FA1FC1CF5BB /* Resources */,
+				793A589EBFB7778AED971AFF /* Frameworks */,
+				B9CA34C4BF74653E0982929F /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F92641D76CB170E94B447575 /* PBXTargetDependency */,
+			);
+			name = GIFDeck;
+			packageProductDependencies = (
+				81A70C1E31D07282D3756227 /* GIFDeckCore */,
+			);
+			productName = GIFDeck;
+			productReference = 2FA01DDB2C21FAE26C3E42F8 /* GIFDeck.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BF21C0D0B87D05FB036C6C2E /* GIFDeckTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 994C39DCE17733C82CF0460D /* Build configuration list for PBXNativeTarget "GIFDeckTests" */;
+			buildPhases = (
+				6F5DBF7B0ADF28BB17122A40 /* Sources */,
+				2F5FEB6074D3562703AF8165 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				25BF4166D56A9ADB39A1BB40 /* PBXTargetDependency */,
+			);
+			name = GIFDeckTests;
+			packageProductDependencies = (
+				C17B1E7DE1FA804E3D23CCB5 /* GIFDeckCore */,
+			);
+			productName = GIFDeckTests;
+			productReference = CCA6A6FEE148497D011A69FD /* GIFDeckTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9DC78D62472F7B77D7A76136 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					67A7336760728220B78ABF10 = {
+						ProvisioningStyle = Automatic;
+					};
+					8179A67851D3F76509BED811 = {
+						ProvisioningStyle = Automatic;
+					};
+					BF21C0D0B87D05FB036C6C2E = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = F1659743FEB93D93B5D168EF /* Build configuration list for PBXProject "GIFDeck" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7475A76F8AAA454BA0D9C51A;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				02BA9BD918CEE246ADE1B233 /* XCLocalSwiftPackageReference "Core" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5CF60D682FDA89F33BEB7278 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8179A67851D3F76509BED811 /* GIFDeck */,
+				67A7336760728220B78ABF10 /* GIFDeckMessages */,
+				BF21C0D0B87D05FB036C6C2E /* GIFDeckTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		04C8F23AE3E75FA1FC1CF5BB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E969318B8C74E28B4D7D14F7 /* AppAssets.xcassets in Resources */,
+				ED311DF2D6BB1D043D514B70 /* GIFDeckIcon29@2x.png in Resources */,
+				1F344CB6DF908E126FDFF973 /* GIFDeckIcon29@3x.png in Resources */,
+				FAF27EE1A2AFE2AA03561712 /* GIFDeckIcon40@2x.png in Resources */,
+				DF1B46A1DAC1EFD6505867BD /* GIFDeckIcon40@3x.png in Resources */,
+				D21382EC9A491E3F1E123BE5 /* GIFDeckIcon60@2x.png in Resources */,
+				963652DA8EE65A8E7FE14FA9 /* GIFDeckIcon60@3x.png in Resources */,
+				9C06A7282CB95FF7A6B9F9BD /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8425BCADA371D4311AE9EF47 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				24B3D0201B4448D694854090 /* Messages-1024x768.png in Resources */,
+				1799820A6F20513C52AC917E /* Messages-120x90.png in Resources */,
+				75CF14237B57B9C5758FD194 /* Messages-134x100.png in Resources */,
+				9C6257DA98FA58D6DE3D6B97 /* Messages-148x110.png in Resources */,
+				829B2951E4981C04B9D24D52 /* Messages-180x135.png in Resources */,
+				CAD1824DC2EBDC08C9C48C05 /* Messages-54x40.png in Resources */,
+				45C3621737179BA632343F7D /* Messages-58x58.png in Resources */,
+				FC97A90F3F2A8D240355669E /* Messages-64x48.png in Resources */,
+				C0CD3F9713A8E5F739BBEEFA /* Messages-81x60.png in Resources */,
+				EA9C1B05CB2D381E11482D60 /* Messages-87x87.png in Resources */,
+				6A875B5DF0AADFF0946E7710 /* Messages-96x72.png in Resources */,
+				05CA4506129EB20EE408C09D /* MessagesAssets.xcassets in Resources */,
+				73652355399413FB80C9D043 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2585E1224C17773822C7516E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5EC6F63EBC4B4B9CED466520 /* GIFDeckApp.swift in Sources */,
+				078A54265841E81A6744CD87 /* ManualHomeView.swift in Sources */,
+				4C56784D6F49FDC9159120BD /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6F5DBF7B0ADF28BB17122A40 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3EC057984682E23E7013E0A5 /* LibraryTests.swift in Sources */,
+				FF0AF685FF5E032D54D50E61 /* NativeTests.swift in Sources */,
+				0729E1F213C4974AA59B4798 /* ProvisioningProfileTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C9AC57F247687AE73CAA5939 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				078B2E812A0BD7B6BED82E52 /* AnimatedGIFView.swift in Sources */,
+				D8028DCBC235FD5C8C5652D5 /* AppEnvironment.swift in Sources */,
+				76D27D5466500B6B156503E8 /* GIFGrid.swift in Sources */,
+				72A9A606F49A0B9E803AFA9B /* ImportLibraryModel.swift in Sources */,
+				D4A69EA60C92E2A79D80ACAA /* ImportLibraryView.swift in Sources */,
+				B687A95DBC5F343A67342BBB /* MessagesViewController.swift in Sources */,
+				FFC236F15E54FA6F8B8487D1 /* PhotoImport.swift in Sources */,
+				998F182AFF46D6FA4AC29888 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		25BF4166D56A9ADB39A1BB40 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8179A67851D3F76509BED811 /* GIFDeck */;
+			targetProxy = 78600FCE20EE7D448E57EE94 /* PBXContainerItemProxy */;
+		};
+		F92641D76CB170E94B447575 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 67A7336760728220B78ABF10 /* GIFDeckMessages */;
+			targetProxy = 3561A78FC03C6F11A8BD2A88 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		65C65C5F042AD8D3DB33A46D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon";
+				CODE_SIGN_ENTITLEMENTS = Config/GIFDeckMessages.entitlements;
+				INFOPLIST_FILE = "Config/Messages-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(GIFDECK_MESSAGES_BUNDLE_ID)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		66568EC8E915AE1B1973F916 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9FBDEA0648E39AB8C2A15882 /* Identifiers.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 8;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		7E6DB33A3702D40FCA2E5EEE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "iMessage App Icon";
+				CODE_SIGN_ENTITLEMENTS = Config/GIFDeckMessages.entitlements;
+				INFOPLIST_FILE = "Config/Messages-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(GIFDECK_MESSAGES_BUNDLE_ID)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		982F7ECED11DBA5C2236844D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/GIFDeck.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(GIFDECK_BUNDLE_ID)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B348ED6177E2781DEFA76469 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(GIFDECK_BUNDLE_ID).tests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GIFDeck.app/GIFDeck";
+			};
+			name = Debug;
+		};
+		C1068046A1B1DE0163DAD7F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/GIFDeck.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(GIFDECK_BUNDLE_ID)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		D6E2C9E8D4606BE2A4269F01 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(GIFDECK_BUNDLE_ID).tests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GIFDeck.app/GIFDeck";
+			};
+			name = Release;
+		};
+		E22227C41FD31626C9CBB523 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9FBDEA0648E39AB8C2A15882 /* Identifiers.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 8;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		01BF043A1E3CEA92B40DA950 /* Build configuration list for PBXNativeTarget "GIFDeck" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				982F7ECED11DBA5C2236844D /* Debug */,
+				C1068046A1B1DE0163DAD7F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		2FBD8808AFC1FD04670865C6 /* Build configuration list for PBXNativeTarget "GIFDeckMessages" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				65C65C5F042AD8D3DB33A46D /* Debug */,
+				7E6DB33A3702D40FCA2E5EEE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		994C39DCE17733C82CF0460D /* Build configuration list for PBXNativeTarget "GIFDeckTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B348ED6177E2781DEFA76469 /* Debug */,
+				D6E2C9E8D4606BE2A4269F01 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F1659743FEB93D93B5D168EF /* Build configuration list for PBXProject "GIFDeck" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E22227C41FD31626C9CBB523 /* Debug */,
+				66568EC8E915AE1B1973F916 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		02BA9BD918CEE246ADE1B233 /* XCLocalSwiftPackageReference "Core" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Core;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		643D0A13CA83A7EA4438474D /* GIFDeckCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GIFDeckCore;
+		};
+		81A70C1E31D07282D3756227 /* GIFDeckCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GIFDeckCore;
+		};
+		C17B1E7DE1FA804E3D23CCB5 /* GIFDeckCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GIFDeckCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 9DC78D62472F7B77D7A76136 /* Project object */;
+}

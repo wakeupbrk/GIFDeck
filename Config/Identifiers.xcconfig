@@ -1,0 +1,5 @@
+// Change these together before provisioning. No developer team is stored here.
+GIFDECK_BUNDLE_ID = app.gifdeck.library
+GIFDECK_MESSAGES_BUNDLE_ID = $(GIFDECK_BUNDLE_ID).messages
+GIFDECK_APP_GROUP = group.$(GIFDECK_BUNDLE_ID)
+GIFDECK_URL_SCHEME = gifdeck

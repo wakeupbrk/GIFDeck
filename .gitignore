@@ -1,0 +1,16 @@
+.DS_Store
+.build-artifacts/
+Core/.build/
+dist/
+*.xcuserstate
+xcuserdata/
+Config/Signing.local.xcconfig
+*.mobileprovision
+*.p12
+*.cer
+.swiftpm/
+*.key
+*.pem
+*.pfx
+*.p8
+*.xcarchive/

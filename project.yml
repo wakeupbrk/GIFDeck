@@ -1,0 +1,131 @@
+name: GIFDeck
+options:
+  bundleIdPrefix: app.gifdeck
+  deploymentTarget:
+    iOS: '17.0'
+  xcodeVersion: '26.6'
+  createIntermediateGroups: true
+  groupSortPosition: top
+packages:
+  GIFDeckCore:
+    path: Core
+configFiles:
+  Debug: Config/Identifiers.xcconfig
+  Release: Config/Identifiers.xcconfig
+settings:
+  base:
+    SWIFT_VERSION: '6.0'
+    SWIFT_STRICT_CONCURRENCY: complete
+    SWIFT_TREAT_WARNINGS_AS_ERRORS: YES
+    GCC_TREAT_WARNINGS_AS_ERRORS: YES
+    CODE_SIGN_STYLE: Automatic
+    TARGETED_DEVICE_FAMILY: '1'
+    MARKETING_VERSION: '1.1'
+    CURRENT_PROJECT_VERSION: '8'
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+targets:
+  GIFDeck:
+    type: application
+    platform: iOS
+    sources:
+      - App/GIFDeckApp.swift
+      - App/ManualHomeView.swift
+      - UI/Theme.swift
+      - path: Resources/AppAssets.xcassets
+      - path: Resources/StandaloneAppIcons
+      - path: Resources/PrivacyInfo.xcprivacy
+    dependencies:
+      - package: GIFDeckCore
+      - target: GIFDeckMessages
+        embed: true
+      - sdk: ImageIO.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(GIFDECK_BUNDLE_ID)
+        CODE_SIGN_ENTITLEMENTS: Config/GIFDeck.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        TARGETED_DEVICE_FAMILY: '1'
+    info:
+      path: Config/App-Info.plist
+      properties:
+        CFBundleDisplayName: GIFDeck Fresh
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        ITSAppUsesNonExemptEncryption: false
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+          UISceneConfigurations: {}
+        CFBundleIcons:
+          CFBundlePrimaryIcon:
+            CFBundleIconFiles: [GIFDeckIcon29, GIFDeckIcon40, GIFDeckIcon60]
+  GIFDeckMessages:
+    type: app-extension.messages
+    platform: iOS
+    sources:
+      - MessagesExtension/MessagesViewController.swift
+      - Shared/AppEnvironment.swift
+      - Shared/PhotoImport.swift
+      - Shared/ImportLibraryModel.swift
+      - UI/ImportLibraryView.swift
+      - path: UI/AnimatedGIFView.swift
+      - path: UI/GIFGrid.swift
+      - path: UI/Theme.swift
+      - path: Resources/MessagesAssets.xcassets
+      - path: Resources/StandaloneMessagesIcons
+      - path: Resources/PrivacyInfo.xcprivacy
+    dependencies:
+      - package: GIFDeckCore
+      - sdk: Messages.framework
+      - sdk: PhotosUI.framework
+      - sdk: ImageIO.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(GIFDECK_MESSAGES_BUNDLE_ID)
+        CODE_SIGN_ENTITLEMENTS: Config/GIFDeckMessages.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: iMessage App Icon
+        APPLICATION_EXTENSION_API_ONLY: YES
+        SKIP_INSTALL: YES
+        TARGETED_DEVICE_FAMILY: '1'
+    info:
+      path: Config/Messages-Info.plist
+      properties:
+        CFBundleDisplayName: GIFDeck Fresh
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleIcons:
+          CFBundlePrimaryIcon:
+            CFBundleIconFiles: [Messages-120x90, Messages-180x135, Messages-54x40, Messages-81x60, Messages-64x48, Messages-96x72]
+        MSMessagesExtensionStoreIconName: Messages-1024x768
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.message-payload-provider
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).MessagesViewController
+  GIFDeckTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - Tests
+      - Core/Tests/GIFDeckCoreTests
+    dependencies:
+      - target: GIFDeck
+      - package: GIFDeckCore
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: $(GIFDECK_BUNDLE_ID).tests
+schemes:
+  GIFDeck:
+    build:
+      targets:
+        GIFDeck: all
+        GIFDeckMessages: all
+        GIFDeckTests: [test]
+    test:
+      targets: [GIFDeckTests]
+    run:
+      config: Debug
+    archive:
+      config: Release
