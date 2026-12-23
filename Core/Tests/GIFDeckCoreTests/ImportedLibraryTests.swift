@@ -62,6 +62,62 @@ final class ImportedLibraryTests: XCTestCase, @unchecked Sendable {
         let names = try await store.cachedFilenames(); XCTAssertTrue(names.isEmpty)
         XCTAssertEqual(try Data(contentsOf: original), gif)
     }
+    /// Distinct images: bytes after a GIF's trailer change its hash, not its picture.
+    private func fill(_ library: ImportedLibrary, in root: URL, count: Int) async throws -> LibraryIndex {
+        var index = LibraryIndex()
+        for number in 0..<count {
+            let file = root.appendingPathComponent("\(number).gif")
+            try (gif + Data([UInt8(number)])).write(to: file)
+            index = try await library.add(file: file).index
+        }
+        return index
+    }
+    func testAddingAndRemovingAfterIndexDamageKeepsEveryOtherImage() async throws {
+        for damaged in ["index.json", "selection.json"] {
+            let root = try workspace(); defer { try? FileManager.default.removeItem(at: root) }
+            let store = try LibraryStore(root: root.appendingPathComponent("library")); let library = ImportedLibrary(store: store)
+            let before = try await fill(library, in: root, count: 5)
+            try Data("{broken".utf8).write(to: store.root.appendingPathComponent(damaged))
+            let extra = root.appendingPathComponent("extra.gif"); try (gif + Data([99])).write(to: extra)
+            let added = try await library.add(file: extra).index
+            XCTAssertEqual(added.records.count, 6, damaged)
+            let removed = try await library.remove(id: XCTUnwrap(added.records.last?.id))
+            XCTAssertEqual(Set(removed.records.map(\.id)), Set(before.records.map(\.id)), damaged)
+            let names = try await store.cachedFilenames()
+            XCTAssertEqual(names, Set(before.records.compactMap(\.cachedFilename)), damaged)
+        }
+    }
+    func testLoadingRebuildsADamagedIndexOnce() async throws {
+        let root = try workspace(); defer { try? FileManager.default.removeItem(at: root) }
+        let store = try LibraryStore(root: root.appendingPathComponent("library")); let library = ImportedLibrary(store: store)
+        let before = try await fill(library, in: root, count: 3)
+        try Data("{broken".utf8).write(to: store.root.appendingPathComponent("index.json"))
+        let first = try await library.load(), second = try await library.load()
+        XCTAssertTrue(first.repaired); XCTAssertFalse(second.repaired)
+        XCTAssertEqual(first.index.records.map(\.id), before.records.map(\.id))
+        XCTAssertEqual(first.index, second.index)
+    }
+    func testUnreadableAndUnlistedFilesSurviveRebuildAndRemoval() async throws {
+        let root = try workspace(); defer { try? FileManager.default.removeItem(at: root) }
+        let store = try LibraryStore(root: root.appendingPathComponent("library")); let library = ImportedLibrary(store: store)
+        _ = try await fill(library, in: root, count: 1)
+        try Data("not an image".utf8).write(to: store.fileURL("mystery.gif"))
+        try Data().write(to: store.gifsDirectory.appendingPathComponent(".import-stale"))
+        try Data("{broken".utf8).write(to: store.root.appendingPathComponent("index.json"))
+        let index = try await library.load().index
+        XCTAssertEqual(index.records.count, 1)
+        _ = try await library.remove(id: XCTUnwrap(index.records.first?.id))
+        XCTAssertEqual(try FileManager.default.contentsOfDirectory(atPath: store.gifsDirectory.path), ["mystery.gif"])
+    }
+    func testNewerSchemaIsNeverRebuilt() async throws {
+        let root = try workspace(); defer { try? FileManager.default.removeItem(at: root) }
+        let store = try LibraryStore(root: root.appendingPathComponent("library")); let library = ImportedLibrary(store: store)
+        var index = try await fill(library, in: root, count: 1); index.schemaVersion = 99
+        let data = try JSONEncoder().encode(index), file = store.root.appendingPathComponent("index.json")
+        try data.write(to: file)
+        do { _ = try await library.load(); XCTFail("Newer library was rebuilt") } catch StorageError.unsupportedSchema { }
+        XCTAssertEqual(try Data(contentsOf: file), data)
+    }
     func testStaticPNGIsPreservedWithCorrectFileType() async throws {
         let root = try workspace(); defer { try? FileManager.default.removeItem(at: root) }
         let source = try XCTUnwrap(CGImageSourceCreateWithData(gif as CFData, nil))

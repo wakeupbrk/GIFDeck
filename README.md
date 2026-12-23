@@ -24,7 +24,7 @@ Save GIFs and photos to your own Messages library, preview them as you browse, a
   <img src="Documentation/Screenshots/setup.png" alt="GIFDeck Fresh setup instructions and Open Messages button" width="300">
 </p>
 
-The screenshots show build 7 on an iPhone. The current public package is build 8 with the same interface and neutral app identifiers.
+The screenshots show build 7 on an iPhone. The current public package is build 9 with the same interface and neutral app identifiers.
 
 ## Install
 
@@ -61,6 +61,6 @@ Certificates, profiles, private keys, personal signing settings, device logs, bu
 
 ## Validation
 
-The current source passes 25 core tests, the production privacy audit, the arm64 device Release archive, and IPA signature/structure validation. Tests include byte-preserving imports, persistence, deduplication, invalid-image isolation, safe removal, 37 concurrent frame decoders advancing and looping, and previews after the originals are removed.
+The current source passes 29 core tests, the production privacy audit, the arm64 device Release archive, and IPA signature/structure validation. Tests include byte-preserving imports, persistence, deduplication, invalid-image isolation, safe removal, damaged-index recovery, 37 concurrent frame decoders advancing and looping, and previews after the originals are removed.
 
 Automated checks verify the packaged build and identifiers and the absence of personal Apple signing metadata. They do not establish every Messages gesture or delivery behavior on a phone. See [the QA notes](Documentation/QA.md) for the acceptance checklist.

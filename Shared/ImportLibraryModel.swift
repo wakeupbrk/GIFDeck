@@ -27,13 +27,11 @@ import GIFDeckCore
     }
     func deactivate() { isActive = false }
     func reload() async {
-        guard let store else { return }
+        guard let library else { return }
         do {
-            let snapshot = try await store.read()
-            index = snapshot.index
-            if snapshot.recoveredCorruption {
-                errorMessage = "The saved library index is damaged. Your files are retained. Restore from your originals or a backup of the library."
-            }
+            let result = try await library.load()
+            index = result.index
+            if result.repaired { status = "GIFDeck’s library index was damaged, so it was rebuilt from your saved images." }
         } catch { errorMessage = error.localizedDescription }
     }
     func importPhotos(_ items: [PhotosPickerItem]) {

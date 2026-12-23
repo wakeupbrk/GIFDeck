@@ -111,6 +111,15 @@ public actor LibraryStore {
             if !names.contains(url.lastPathComponent) { try FileManager.default.removeItem(at: url) }
         }
     }
+    /// Deletes these files, plus partial copies left by an interrupted import. Anything else stays.
+    public func delete(_ names: [String], lease: LibraryLease) throws {
+        _ = lease
+        let names = Set(names)
+        for url in try FileManager.default.contentsOfDirectory(at: gifsDirectory, includingPropertiesForKeys: nil)
+        where names.contains(url.lastPathComponent) || url.lastPathComponent.hasPrefix(".import-") {
+            try FileManager.default.removeItem(at: url)
+        }
+    }
     private func atomicWrite(_ data: Data, to destination: URL) throws {
         let temp = root.appendingPathComponent(".write-\(UUID().uuidString)")
         defer { try? FileManager.default.removeItem(at: temp) }
