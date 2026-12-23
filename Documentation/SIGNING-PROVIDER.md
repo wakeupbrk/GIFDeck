@@ -7,7 +7,7 @@ Release IPAs contain ad-hoc integrity signatures only. They do not contain an Ap
 | iPhone app | `app.gifdeck.library` |
 | Messages extension | `app.gifdeck.library.messages` |
 
-The iOS/Messages display name is GIFDeck Fresh. The public release is version 1.1, build 8. The running Messages header displays its actual build number.
+The iOS/Messages display name is GIFDeck Fresh. The public release is version 1.1, build 9. The running Messages header displays its actual build number.
 
 Use your signing installer to provision and sign both bundles. Preserve `PlugIns/GIFDeckMessages.appex`, sign the extension before the containing app, and package the complete Payload. The capability entitlement files are empty: App Groups are not required.
 

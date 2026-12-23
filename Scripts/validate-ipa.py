@@ -30,7 +30,7 @@ with tempfile.TemporaryDirectory(prefix="gifdeck-validate-") as temp:
         assert info.get("CFBundleSupportedPlatforms") == ["iPhoneOS"], "Simulator product packaged"
         assert "GIFDeckAppGroup" not in info
         assert not any(key.endswith("UsageDescription") for key in info), "Broad permission prompt is not needed"
-        assert info["CFBundleVersion"] == "8", "Expected GIFDeck build 8"
+        assert info["CFBundleVersion"] == "9", "Expected GIFDeck build 9"
         expected_identifier = "app.gifdeck.library.messages" if bundle == extension else "app.gifdeck.library"
         assert info["CFBundleIdentifier"] == expected_identifier, "Wrong fresh bundle identifier"
         if bundle == extension:
